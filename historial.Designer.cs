@@ -53,6 +53,7 @@
             this.label9 = new System.Windows.Forms.Label();
             this.lblTopGanador = new System.Windows.Forms.Label();
             this.panel4 = new System.Windows.Forms.Panel();
+            this.lblRegistrosEncontrados = new System.Windows.Forms.Label();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.lblTotalApostado = new System.Windows.Forms.Label();
             this.lblTotalPartidas = new System.Windows.Forms.Label();
@@ -62,7 +63,6 @@
             this.label15 = new System.Windows.Forms.Label();
             this.label14 = new System.Windows.Forms.Label();
             this.label13 = new System.Windows.Forms.Label();
-            this.lblRegistrosEncontrados = new System.Windows.Forms.Label();
             this.panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.dgvResultados)).BeginInit();
@@ -365,6 +365,16 @@
             this.panel4.Size = new System.Drawing.Size(1489, 138);
             this.panel4.TabIndex = 6;
             // 
+            // lblRegistrosEncontrados
+            // 
+            this.lblRegistrosEncontrados.AutoSize = true;
+            this.lblRegistrosEncontrados.ForeColor = System.Drawing.Color.White;
+            this.lblRegistrosEncontrados.Location = new System.Drawing.Point(93, 121);
+            this.lblRegistrosEncontrados.Name = "lblRegistrosEncontrados";
+            this.lblRegistrosEncontrados.Size = new System.Drawing.Size(308, 20);
+            this.lblRegistrosEncontrados.TabIndex = 5;
+            this.lblRegistrosEncontrados.Text = "RESULTADOS — 0 registros encontrados";
+            // 
             // pictureBox1
             // 
             this.pictureBox1.BackColor = System.Drawing.Color.White;
@@ -465,16 +475,6 @@
             this.label13.TabIndex = 5;
             this.label13.Text = "Total Ganancia";
             // 
-            // lblRegistrosEncontrados
-            // 
-            this.lblRegistrosEncontrados.AutoSize = true;
-            this.lblRegistrosEncontrados.ForeColor = System.Drawing.Color.White;
-            this.lblRegistrosEncontrados.Location = new System.Drawing.Point(93, 121);
-            this.lblRegistrosEncontrados.Name = "lblRegistrosEncontrados";
-            this.lblRegistrosEncontrados.Size = new System.Drawing.Size(308, 20);
-            this.lblRegistrosEncontrados.TabIndex = 5;
-            this.lblRegistrosEncontrados.Text = "RESULTADOS — 0 registros encontrados";
-            // 
             // historial
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
@@ -491,6 +491,7 @@
             this.Margin = new System.Windows.Forms.Padding(3, 4, 3, 4);
             this.Name = "historial";
             this.Text = "historial";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();

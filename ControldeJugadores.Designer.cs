@@ -187,7 +187,7 @@
             this.dgvJugadores.BackgroundColor = System.Drawing.Color.FromArgb(((int)(((byte)(23)))), ((int)(((byte)(42)))), ((int)(((byte)(69)))));
             this.dgvJugadores.BorderStyle = System.Windows.Forms.BorderStyle.None;
             this.dgvJugadores.ColumnHeadersHeightSizeMode = System.Windows.Forms.DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            this.dgvJugadores.Location = new System.Drawing.Point(20, 70);
+            this.dgvJugadores.Location = new System.Drawing.Point(16, 70);
             this.dgvJugadores.Name = "dgvJugadores";
             this.dgvJugadores.RowHeadersVisible = false;
             this.dgvJugadores.RowHeadersWidth = 62;
@@ -233,6 +233,7 @@
             this.Name = "ControldeJugadores";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "AZAR_USAM — Sistema de Gestión de Jugadores";
+            this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
             this.Load += new System.EventHandler(this.ControldeJugadores_Load);
             this.panel1.ResumeLayout(false);
             this.panel1.PerformLayout();
